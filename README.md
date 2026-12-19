@@ -4,7 +4,7 @@ A **Find a Match** board game built using **pure HTML `<table>` and CSS without 
 
 ## Live Demo
 
-- **View Live Project:** [https://code-excellence.github.io/Pure-CSS-Find-a-Match-Board-Game/](https://code-excellence.github.io/Pure-CSS-Find-a-Match-Board-Game/)
+- **View Live Project:** [https://code-excellence-12.github.io/Pure-CSS-Find-a-Match-Board-Game/](https://code-excellence-12.github.io/Pure-CSS-Find-a-Match-Board-Game/)
 
 ## Philosophy & Craft Vision & Learning Context
 
